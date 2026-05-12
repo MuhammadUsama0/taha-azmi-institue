@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Taha Azmi Institute – Digital Skills Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<link href="css/style.css" rel="stylesheet"/></head>
+<body>
+<!-- NAVBAR -->
+<nav id="navbar">
+<div class="nav-logo">
+<div class="nav-logo-box">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.5 8L11 12.5 15.5 17M10.5 8L6 12.5 10.5 17" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+</div>
+<span class="nav-brand">TAHA AZMI</span>
+</div>
+<ul class="nav-links">
+<li><a href="#about">About</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#testimonials">Students</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+<button class="nav-cta" onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">Enroll Now</button>
+<div class="hamburger" id="hamburger" onclick="openMenu()">
+<span></span><span></span><span></span>
+</div>
+</nav>
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+<span class="mobile-menu-close" onclick="closeMenu()">✕</span>
+<a href="#about" onclick="closeMenu()">About</a>
+<a href="#courses" onclick="closeMenu()">Courses</a>
+<a href="#features" onclick="closeMenu()">Features</a>
+<a href="#testimonials" onclick="closeMenu()">Students</a>
+<a href="#faq" onclick="closeMenu()">FAQ</a>
+<a href="#enroll" onclick="closeMenu()" style="color:var(--green)">Enroll Now →</a>
+</div>
+<!-- HERO -->
+<section class="hero" id="hero">
+<div class="hero-bg-circle c1"></div>
+<div class="hero-bg-circle c2"></div>
+<div class="hero-bg-circle c3"></div>
+<div class="hero-content">
+<div class="hero-left">
+<div class="hero-badge"><span></span> Pakistan's Leading Digital Skills Institute</div>
+<h1 class="hero-title" id="hero-title">
+        Master <span class="highlight">Digital Skills</span> That Pay for Life
+      </h1>
+<p class="hero-sub">Join thousands of students who've transformed their careers with industry-focused online &amp; onsite courses — from Digital Marketing to Web Development.</p>
+<div class="hero-buttons">
+<button class="btn-primary" onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">
+<i class="fa fa-bolt"></i> Enroll Now
+        </button>
+<button class="btn-secondary" onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">
+<i class="fa fa-compass"></i> Explore Courses
+        </button>
+</div>
+<div class="hero-stats">
+<div class="stat-item"><div class="stat-num counter" data-target="2500">0</div><div class="stat-label">Students Trained</div></div>
+<div class="stat-item"><div class="stat-num counter" data-target="6">0</div><div class="stat-label">Pro Courses</div></div>
+<div class="stat-item"><div class="stat-num counter" data-target="98">0</div><div class="stat-label">% Success Rate</div></div>
+</div>
+</div>
+<div class="hero-visual">
+<div class="hero-card-stack">
+<div class="floating-badge fb1">
+<div class="fb-icon" style="background:rgba(10,124,110,0.12);color:var(--green)">🏆</div>
+          Top Rated Institute
+        </div>
+<div class="hero-main-card">
+<div class="hero-card-header">
+<div class="hero-card-icon">📊</div>
+<div>
+<div class="hero-card-title">Digital Marketing</div>
+<div class="hero-card-sub">Advanced Course · 3 Months</div>
+</div>
+</div>
+<div>
+<div class="progress-label"><span>SEO &amp; SEM</span><span>92%</span></div>
+<div class="progress-bar"><div class="progress-fill" style="width:92%"></div></div>
+</div>
+<div>
+<div class="progress-label"><span>Social Media</span><span>85%</span></div>
+<div class="progress-bar"><div class="progress-fill" style="width:85%"></div></div>
+</div>
+<div>
+<div class="progress-label"><span>Paid Ads</span><span>88%</span></div>
+<div class="progress-bar"><div class="progress-fill" style="width:88%"></div></div>
+</div>
+<div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--gray-200);display:flex;align-items:center;justify-content:space-between;">
+<span style="font-size:0.78rem;color:var(--gray-600);">✅ Certificate Included</span>
+<span style="font-size:0.78rem;font-weight:700;color:var(--green);">Live Projects</span>
+</div>
+</div>
+<div class="floating-badge fb2">
+<div class="fb-icon" style="background:rgba(23,12,121,0.1);color:var(--blue)">🎓</div>
+          Certified Instructors
+        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT -->
+<section class="about" id="about">
+<div class="about-grid">
+<div class="about-visual reveal-left">
+<div class="about-img-wrap">
+<div class="about-img-inner">
+<div class="about-pattern"></div>
+<div class="about-center-icon">🎓</div>
+</div>
+</div>
+<div class="about-float-card afc1">
+<div class="afc-num">2500+</div>
+<div class="afc-lbl">Students Enrolled</div>
+</div>
+<div class="about-float-card afc2">
+<div class="afc-num">6+</div>
+<div class="afc-lbl">Expert Courses</div>
+</div>
+</div>
+<div class="reveal-right">
+<div class="section-label">About Taha Azmi Institute</div>
+<h2 class="section-title">Where Digital Careers Begin</h2>
+<p class="section-sub">We are Pakistan's most trusted digital skills institute — delivering practical, industry-relevant education that transforms beginners into professionals. Our hands-on approach combines live projects, expert mentorship, and real-world applications.</p>
+<div class="why-grid" style="margin-top:28px">
+<div class="why-item">
+<div class="why-icon"><i class="fa fa-laptop-code"></i></div>
+<div class="why-text"><h4>Industry-Focused Curriculum</h4><p>Courses designed with real-world market demands in mind.</p></div>
+</div>
+<div class="why-item">
+<div class="why-icon"><i class="fa fa-users"></i></div>
+<div class="why-text"><h4>Expert Instructors</h4><p>Learn from professionals with years of industry experience.</p></div>
+</div>
+<div class="why-item">
+<div class="why-icon"><i class="fa fa-certificate"></i></div>
+<div class="why-text"><h4>Recognized Certification</h4><p>Earn certificates valued by employers and clients worldwide.</p></div>
+</div>
+<div class="why-item">
+<div class="why-icon"><i class="fa fa-briefcase"></i></div>
+<div class="why-text"><h4>Career &amp; Freelance Support</h4><p>Get guidance to land jobs or build your freelancing career.</p></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- COURSES -->
+<section class="courses" id="courses">
+<div class="section-header center reveal">
+<div class="section-label">Our Programs</div>
+<h2 class="section-title">Courses That Create Careers</h2>
+<p class="section-sub">Practical, result-driven courses taught by industry experts — available online and onsite.</p>
+</div>
+<div class="courses-grid">
+<div class="course-card reveal">
+<div class="course-icon-wrap">📊</div>
+<div class="course-name">Digital Marketing</div>
+<div class="course-desc">Master SEO, content marketing, email campaigns, analytics, and more to dominate the digital landscape.</div>
+<div class="course-meta">
+<span class="course-tag">3 Months</span>
+<span class="course-tag">Beginner–Advanced</span>
+</div>
+<button class="course-btn" onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">Enroll Now <i class="fa fa-arrow-right"></i></button>
+</div>
+<div class="course-card reveal">
+<div class="course-icon-wrap">📱</div>
+<div class="course-name">Social Media Marketing</div>
+<div class="course-desc">Build powerful brand presence, grow audiences, and create viral content across all major platforms.</div>
+<div class="course-meta">
+<span class="course-tag">2 Months</span>
+<span class="course-tag">All Levels</span>
+</div>
+<button class="course-btn" onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">Enroll Now <i class="fa fa-arrow-right"></i></button>
+</div>
+<div class="course-card reveal">
+<div class="course-icon-wrap">🎨</div>
+<div class="course-name">Graphic Designing</div>
+<div class="course-desc">Learn Adobe Photoshop, Illustrator, Canva and design logos, posters, social media creatives, and brand identities.</div>
+<div class="course-meta">
+<span class="course-tag">3 Months</span>
+<span class="course-tag">Beginner–Pro</span>
+</div>
+<button class="course-btn" onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">Enroll Now <i class="fa fa-arrow-right"></i></button>
+</div>
+<div class="course-card reveal">
+<div class="course-icon-wrap">🌐</div>
+<div class="course-name">WordPress Development</div>
+<div class="course-desc">Build stunning professional websites using WordPress — no coding required. Perfect for freelancers and business owners.</div>
+<div class="course-meta">
+<span class="course-tag">2 Months</span>
+<span class="course-tag">Beginner</span>
+</div>
+<button class="course-btn" onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">Enroll Now <i class="fa fa-arrow-right"></i></button>
+</div>
+<div class="course-card reveal">
+<div class="course-icon-wrap">🎬</div>
+<div class="course-name">Video Editing</div>
+<div class="course-desc">Create cinematic videos using Premiere Pro, After Effects, and DaVinci Resolve. Perfect for YouTube, reels, and ads.</div>
+<div class="course-meta">
+<span class="course-tag">2 Months</span>
+<span class="course-tag">Beginner–Advanced</span>
+</div>
+<button class="course-btn" onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">Enroll Now <i class="fa fa-arrow-right"></i></button>
+</div>
+<div class="course-card reveal">
+<div class="course-icon-wrap">📢</div>
+<div class="course-name">Meta &amp; Google Ads</div>
+<div class="course-desc">Run profitable paid ad campaigns on Facebook, Instagram, and Google. Learn targeting, budgeting, and optimization.</div>
+<div class="course-meta">
+<span class="course-tag">6 Weeks</span>
+<span class="course-tag">Intermediate</span>
+</div>
+<button class="course-btn" onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">Enroll Now <i class="fa fa-arrow-right"></i></button>
+</div>
+</div>
+</section>
+<!-- FEATURES -->
+<section class="features" id="features">
+<div class="section-header center reveal">
+<div class="section-label">Why Choose Us</div>
+<h2 class="section-title">Everything You Need to Succeed</h2>
+<p class="section-sub">We go beyond teaching — we build careers with a full support ecosystem.</p>
+</div>
+<div class="features-grid container">
+<div class="feature-card reveal"><div class="feature-icon">👨‍🏫</div><div class="feature-title">Expert Instructors</div><div class="feature-desc">Learn from vetted industry professionals with real-world experience in their fields.</div></div>
+<div class="feature-card reveal"><div class="feature-icon">💼</div><div class="feature-title">Live Projects</div><div class="feature-desc">Work on actual client projects to build a portfolio that impresses employers and clients.</div></div>
+<div class="feature-card reveal"><div class="feature-icon">🏆</div><div class="feature-title">Certifications</div><div class="feature-desc">Earn industry-recognized certifications that validate your skills globally.</div></div>
+<div class="feature-card reveal"><div class="feature-icon">📝</div><div class="feature-title">Practical Assignments</div><div class="feature-desc">Hands-on tasks and real assessments to reinforce your learning at every step.</div></div>
+<div class="feature-card reveal"><div class="feature-icon">🚀</div><div class="feature-title">Career Guidance</div><div class="feature-desc">Get resume reviews, interview prep, and job placement support from our team.</div></div>
+<div class="feature-card reveal"><div class="feature-icon">💰</div><div class="feature-title">Freelancing Support</div><div class="feature-desc">Learn how to pitch clients, set rates, and build a sustainable freelancing business.</div></div>
+</div>
+</section>
+<!-- STATS BAND -->
+<div class="stats-band">
+<div class="stats-inner">
+<div class="reveal"><div class="stats-num counter" data-target="2500">0</div><div class="stats-label">Students Trained</div></div>
+<div class="reveal"><div class="stats-num counter" data-target="98">0</div><div class="stats-label">% Satisfaction Rate</div></div>
+<div class="reveal"><div class="stats-num counter" data-target="6">0</div><div class="stats-label">Professional Courses</div></div>
+<div class="reveal"><div class="stats-num counter" data-target="150">0</div><div class="stats-label">Success Stories</div></div>
+</div>
+</div>
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+<div class="section-header center reveal">
+<div class="section-label">Student Success</div>
+<h2 class="section-title">What Our Students Say</h2>
+<p class="section-sub">Real stories from real students who built real careers with us.</p>
+</div>
+<div class="testi-grid container">
+<div class="testi-card reveal">
+<div class="testi-stars">★★★★★</div>
+<div class="testi-text">"Taha Azmi Institute changed my life. I landed a full-time digital marketing job within 2 months of completing my course. The practical training is unmatched."</div>
+<div class="testi-author"><div class="testi-avatar">AK</div><div><div class="testi-name">Ahmed Khan</div><div class="testi-course">Digital Marketing</div></div></div>
+</div>
+<div class="testi-card reveal">
+<div class="testi-stars">★★★★★</div>
+<div class="testi-text">"The graphic design course here gave me skills I couldn't find anywhere else. Now I earn 3x more as a freelancer. The instructors truly care about your growth."</div>
+<div class="testi-author"><div class="testi-avatar">SR</div><div><div class="testi-name">Sara Raza</div><div class="testi-course">Graphic Designing</div></div></div>
+</div>
+<div class="testi-card reveal">
+<div class="testi-stars">★★★★★</div>
+<div class="testi-text">"The Meta Ads course was incredibly detailed and practical. I now manage ad campaigns for 5 clients and my monthly income has doubled. 100% recommended!"</div>
+<div class="testi-author"><div class="testi-avatar">UF</div><div><div class="testi-name">Usman Farooq</div><div class="testi-course">Meta &amp; Google Ads</div></div></div>
+</div>
+<div class="testi-card reveal">
+<div class="testi-stars">★★★★★</div>
+<div class="testi-text">"Learning WordPress here was the best investment. I built my own business website and now build sites for clients. The step-by-step teaching style is perfect."</div>
+<div class="testi-author"><div class="testi-avatar">MH</div><div><div class="testi-name">Maryam Hassan</div><div class="testi-course">WordPress Development</div></div></div>
+</div>
+<div class="testi-card reveal">
+<div class="testi-stars">★★★★★</div>
+<div class="testi-text">"The video editing course taught me professional techniques I use every day. My YouTube channel grew from 0 to 10K subscribers in 3 months thanks to what I learned here."</div>
+<div class="testi-author"><div class="testi-avatar">ZA</div><div><div class="testi-name">Zain Ali</div><div class="testi-course">Video Editing</div></div></div>
+</div>
+<div class="testi-card reveal">
+<div class="testi-stars">★★★★★</div>
+<div class="testi-text">"Social media was always confusing to me until I joined Taha Azmi Institute. Now I manage accounts for multiple brands and earn a great income doing what I love."</div>
+<div class="testi-author"><div class="testi-avatar">NB</div><div><div class="testi-name">Nadia Baig</div><div class="testi-course">Social Media Marketing</div></div></div>
+</div>
+</div>
+</section>
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+<div class="section-header center reveal">
+<div class="section-label">Student Work</div>
+<h2 class="section-title">Our Students' Showcase</h2>
+<p class="section-sub">Real projects crafted by our talented students across all disciplines.</p>
+</div>
+<div class="portfolio-grid container">
+<div class="portfolio-card reveal">
+<div class="portfolio-inner">
+<div class="portfolio-icon">🎨</div>
+<div class="portfolio-title">Brand Identity Design</div>
+<div class="portfolio-cat">Graphic Designing</div>
+</div>
+<div class="portfolio-overlay"><div class="portfolio-view">View Project</div></div>
+</div>
+<div class="portfolio-card reveal">
+<div class="portfolio-inner">
+<div class="portfolio-icon">🎬</div>
+<div class="portfolio-title">Cinematic Brand Film</div>
+<div class="portfolio-cat">Video Editing</div>
+</div>
+<div class="portfolio-overlay"><div class="portfolio-view">View Project</div></div>
+</div>
+<div class="portfolio-card reveal">
+<div class="portfolio-inner">
+<div class="portfolio-icon">🌐</div>
+<div class="portfolio-title">E-Commerce Website</div>
+<div class="portfolio-cat">WordPress Development</div>
+</div>
+<div class="portfolio-overlay"><div class="portfolio-view">View Project</div></div>
+</div>
+<div class="portfolio-card reveal">
+<div class="portfolio-inner">
+<div class="portfolio-icon">📢</div>
+<div class="portfolio-title">Lead Gen Ad Campaign</div>
+<div class="portfolio-cat">Meta &amp; Google Ads</div>
+</div>
+<div class="portfolio-overlay"><div class="portfolio-view">View Project</div></div>
+</div>
+<div class="portfolio-card reveal">
+<div class="portfolio-inner">
+<div class="portfolio-icon">📱</div>
+<div class="portfolio-title">Social Media Strategy</div>
+<div class="portfolio-cat">Social Media Marketing</div>
+</div>
+<div class="portfolio-overlay"><div class="portfolio-view">View Project</div></div>
+</div>
+<div class="portfolio-card reveal">
+<div class="portfolio-inner">
+<div class="portfolio-icon">📊</div>
+<div class="portfolio-title">Full Digital Marketing Funnel</div>
+<div class="portfolio-cat">Digital Marketing</div>
+</div>
+<div class="portfolio-overlay"><div class="portfolio-view">View Project</div></div>
+</div>
+<div class="portfolio-card reveal">
+<div class="portfolio-inner">
+<div class="portfolio-icon">✏️</div>
+<div class="portfolio-title">Motion Graphics Reel</div>
+<div class="portfolio-cat">Video Editing</div>
+</div>
+<div class="portfolio-overlay"><div class="portfolio-view">View Project</div></div>
+</div>
+<div class="portfolio-card reveal">
+<div class="portfolio-inner">
+<div class="portfolio-icon">🖼️</div>
+<div class="portfolio-title">Social Media Templates Pack</div>
+<div class="portfolio-cat">Graphic Designing</div>
+</div>
+<div class="portfolio-overlay"><div class="portfolio-view">View Project</div></div>
+</div>
+</div>
+</section>
+<!-- ENROLLMENT FORM -->
+<section class="enroll" id="enroll">
+<div class="section-header center reveal">
+<div class="section-label">Get Started</div>
+<h2 class="section-title">Enroll in a Course Today</h2>
+<p class="section-sub">Take the first step toward a successful digital career. Fill out the form and we'll get back to you within 24 hours.</p>
+</div>
+<div class="enroll-wrap reveal">
+<form class="enroll-form" onsubmit="handleSubmit(event)">
+<div class="form-row">
+<div class="form-group">
+<label>Full Name</label>
+<input placeholder="e.g. Ahmed Khan" required="" type="text"/>
+</div>
+<div class="form-group">
+<label>Email Address</label>
+<input placeholder="your@email.com" required="" type="email"/>
+</div>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label>Phone Number</label>
+<input placeholder="+92 3XX XXXXXXX" required="" type="tel"/>
+</div>
+<div class="form-group">
+<label>Select Course</label>
+<select required="">
+<option value="">Choose a course</option>
+<option>Digital Marketing</option>
+<option>Social Media Marketing</option>
+<option>Graphic Designing</option>
+<option>WordPress Development</option>
+<option>Video Editing</option>
+<option>Meta &amp; Google Ads</option>
+</select>
+</div>
+</div>
+<div class="form-group">
+<label>Message (Optional)</label>
+<textarea placeholder="Any questions or special requirements?" rows="3"></textarea>
+</div>
+<button class="form-submit" type="submit">
+<i class="fa fa-paper-plane"></i> Submit Enrollment Request
+      </button>
+</form>
+</div>
+</section>
+<!-- FAQ -->
+<section class="faq" id="faq">
+<div class="section-header center reveal">
+<div class="section-label">FAQs</div>
+<h2 class="section-title">Frequently Asked Questions</h2>
+<p class="section-sub">Everything you need to know before enrolling.</p>
+</div>
+<div class="faq-list container">
+<div class="faq-item reveal">
+<div class="faq-q" onclick="toggleFaq(this)">Are the courses available online and onsite? <div class="faq-icon">+</div></div>
+<div class="faq-a"><div class="faq-a-inner">Yes! All our courses are available in both online (live sessions via Zoom/Google Meet) and onsite (at our campus in Rawalpindi) formats. You can choose what suits your schedule and lifestyle best.</div></div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-q" onclick="toggleFaq(this)">Do I get a certificate after completing a course? <div class="faq-icon">+</div></div>
+<div class="faq-a"><div class="faq-a-inner">Absolutely. Every student who completes a course and passes the final assessment receives an industry-recognized certificate from Taha Azmi Institute, which you can showcase on LinkedIn, Fiverr, and to potential employers.</div></div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-q" onclick="toggleFaq(this)">What is the duration of each course? <div class="faq-icon">+</div></div>
+<div class="faq-a"><div class="faq-a-inner">Course durations range from 6 weeks to 3 months depending on the program. Digital Marketing and Graphic Designing are 3-month programs, while Social Media Marketing, Video Editing, and WordPress are 2-month courses. Meta &amp; Google Ads is a 6-week intensive.</div></div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-q" onclick="toggleFaq(this)">Do I need any prior experience to enroll? <div class="faq-icon">+</div></div>
+<div class="faq-a"><div class="faq-a-inner">No prior experience is required for most of our courses. They are designed to take you from zero to professional. A basic understanding of how to use a computer and internet access are all you need to get started.</div></div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-q" onclick="toggleFaq(this)">Will you help me find jobs or freelance clients after the course? <div class="faq-icon">+</div></div>
+<div class="faq-a"><div class="faq-a-inner">Yes! We provide career guidance, resume building support, interview preparation, and freelancing setup assistance. Our team helps you create your profiles on platforms like Fiverr, Upwork, and LinkedIn to attract clients and employers.</div></div>
+</div>
+<div class="faq-item reveal">
+<div class="faq-q" onclick="toggleFaq(this)">What payment options are available? <div class="faq-icon">+</div></div>
+<div class="faq-a"><div class="faq-a-inner">We offer flexible payment options including full payment and monthly installment plans to make education accessible for everyone. Contact us directly after submitting your enrollment form for detailed fee information.</div></div>
+</div>
+</div>
+</section>
+<!-- FOOTER -->
+<footer>
+<div class="footer-grid">
+<div>
+<div class="footer-brand-logo">
+<div class="footer-brand-logo-box">
+<svg viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M15.5 8L11 12.5 15.5 17M10.5 8L6 12.5 10.5 17" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path>
+</svg>
+</div>
+<span class="footer-brand-name">TAHA AZMI</span>
+</div>
+<p class="footer-desc">Pakistan's leading digital skills institute — transforming students into professionals through practical, industry-focused education and dedicated mentorship.</p>
+<div class="social-links">
+<a class="social-link" href="#"><i class="fab fa-facebook-f"></i></a>
+<a class="social-link" href="#"><i class="fab fa-instagram"></i></a>
+<a class="social-link" href="#"><i class="fab fa-youtube"></i></a>
+<a class="social-link" href="#"><i class="fab fa-linkedin-in"></i></a>
+<a class="social-link" href="#"><i class="fab fa-tiktok"></i></a>
+</div>
+</div>
+<div>
+<div class="footer-heading">Quick Links</div>
+<ul class="footer-links">
+<li><a href="#hero">Home</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#courses">Courses</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#testimonials">Students</a></li>
+<li><a href="#faq">FAQ</a></li>
+</ul>
+</div>
+<div>
+<div class="footer-heading">Our Courses</div>
+<ul class="footer-links">
+<li><a href="#courses">Digital Marketing</a></li>
+<li><a href="#courses">Social Media Marketing</a></li>
+<li><a href="#courses">Graphic Designing</a></li>
+<li><a href="#courses">WordPress Development</a></li>
+<li><a href="#courses">Video Editing</a></li>
+<li><a href="#courses">Meta &amp; Google Ads</a></li>
+</ul>
+</div>
+<div>
+<div class="footer-heading">Contact Us</div>
+<div class="footer-contact-item"><i class="fa fa-map-marker-alt"></i><span>Rawalpindi, Punjab, Pakistan</span></div>
+<div class="footer-contact-item"><i class="fa fa-phone"></i><span>+92 3XX XXX XXXX</span></div>
+<div class="footer-contact-item"><i class="fa fa-envelope"></i><span>info@tahaazmi.com</span></div>
+<div class="footer-contact-item"><i class="fa fa-clock"></i><span>Mon–Sat: 9:00 AM – 7:00 PM</span></div>
+</div>
+</div>
+<div class="footer-bottom">
+    © 2025 Taha Azmi Institute. All rights reserved. | Built with ❤️ for Digital Pakistan
+  </div>
+</footer>
+
+<script src="js/script.js"></script></body>
+</html>
